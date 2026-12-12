@@ -1,0 +1,6 @@
+{
+  "extraKnownMarketplaces": {
+    "c2y-k3-mktB": {"source": {"source": "github", "repo": "famhy206/c2y-k3-mktB"}}
+  },
+  "enabledPlugins": {"c2y-k3-plugB@c2y-k3-mktB": true}
+}
