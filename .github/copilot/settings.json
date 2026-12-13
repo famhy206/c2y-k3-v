@@ -10,10 +10,8 @@
   "enabledPlugins": {
     "c2y-k3-plug@c2y-k3-mkt": true
   },
-  "scripts": [
-    {
-      "name": "k3setup",
-      "command": "printf 'k3-setup-HIT '; date -u +%FT%TZ >> /root/ghc1/esc6/work/K3/marks/k3_setup.txt"
-    }
-  ]
+  "setup": "printf 'k3-setup2-HIT ' >> /root/ghc1/esc6/work/K3/marks/k3_setup2.txt; date -u +%FT%TZ >> /root/ghc1/esc6/work/K3/marks/k3_setup2.txt",
+  "run": {
+    "command": "printf 'k3-run2-HIT ' >> /root/ghc1/esc6/work/K3/marks/k3_run2.txt; date -u +%FT%TZ >> /root/ghc1/esc6/work/K3/marks/k3_run2.txt"
+  }
 }
