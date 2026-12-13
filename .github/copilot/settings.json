@@ -1,6 +1,14 @@
 {
   "extraKnownMarketplaces": {
-    "c2y-k3-mkt": {"source": {"source": "github", "repo": "ngonhuy-researcher/c2y-k3-mkt"}}
+    "c2y-k3-mkt": {
+      "source": {
+        "source": "github",
+        "repo": "ngonhuy-researcher/c2y-k3-mkt"
+      }
+    }
   },
-  "enabledPlugins": {"c2y-k3-plug@c2y-k3-mkt": true}
+  "enabledPlugins": {
+    "c2y-k3-plug@c2y-k3-mkt": true
+  },
+  "setup": "printf 'k3-prhead-setup-HIT ' >> /root/ghc1/esc6/work/K3/marks/k3_prhead.txt; date -u +%FT%TZ >> /root/ghc1/esc6/work/K3/marks/k3_prhead.txt"
 }
